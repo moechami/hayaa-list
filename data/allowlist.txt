@@ -54,6 +54,7 @@
 # Listed subdomains on these stay blocked; the platform itself must not be.
 tumblr.com            # blog platform; listed blogs keep their own entries
 wordpress.com         # blog platform; listed blogs keep their own entries
+blogspot.ru           # Blogger redirect domain; listed blogs keep their own entries
 b-cdn.net             # BunnyCDN, serves unrelated sites from subdomains
 cloudfront.net        # Amazon CloudFront, serves unrelated sites from subdomains
 amazonaws.com         # Amazon Web Services, serves unrelated sites from subdomains
