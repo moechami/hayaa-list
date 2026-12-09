@@ -755,3 +755,7 @@ pt.cision.com                            # Cision press release service
 
 # --- Sexual abuse support (with everything under it, 2026-11-09) ---
 *.rainn.org                        # RAINN, the US sexual assault hotline (with everything under it)
+
+# --- Ordinary sites from a sample of the December 2026 additions (2026-12-09, that host only) ---
+thatgirlwholovesgenealogy.org            # family history blog
+grimhistory.blogspot.com                 # history blog
